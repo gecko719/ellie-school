@@ -13,41 +13,88 @@ p{margin:38px 0 4px;color:#276860}
 a{display:flex;align-items:center;gap:18px;padding:20px;margin:14px 0;border-radius:18px;background:white;color:inherit;text-decoration:none;font-weight:600;font-size:22px;border:1px solid #d4dfda}
 a:after{content:"→";margin-left:auto}
 span{background:#ccece0;border-radius:50%;width:46px;line-height:46px;text-align:center}
-a:nth-child(2) span{background:#ffe39d}a:nth-child(3) span{background:#ffd5bf}
+.row:nth-child(2) span{background:#ffe39d}.row:nth-child(3) span{background:#ffd5bf}
 a:hover,a:focus-visible{outline:3px solid #27796a}
-footer{margin-top:24px;font-size:16px}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;margin:14px 0}
+.row a{margin:0}
+.row .pdf{background:#186357;color:white;font-size:18px;justify-content:center}
+.pdf:after{content:none}
+aside{margin-top:22px;padding:14px 18px;background:#e2efe8;border-radius:14px;font-size:16px}
+@media(max-width:500px){
+main{padding:24px 14px}
+.row a,.row .pdf{padding:12px 10px;font-size:16px;gap:8px}
+span{width:32px;line-height:32px}
+.row a:after{content:none}
+}
 details{margin-top:28px;border-top:1px solid #a7bebb;padding-top:16px}summary{cursor:pointer;padding:10px 0}details a{font-size:18px;padding:14px}
 </style>
 <main>
 <header><b>ellie小學</b><small>小五・上學期</small></header>
+<aside><strong>用 Apple Pencil 寫答案、畫重點</strong><br>
+點「手寫 PDF」，再點「分享」→「儲存到檔案」。建議把單元名稱加進檔名，方便分辨。<br>
+從「檔案」打開剛存的 PDF，點「標示」，選筆或螢光筆。下次接著寫時，請開啟這份已存的檔案。</aside>
 <p>社會　／　第三單元</p>
 <h1>尋根探源話臺灣</h1>
 <nav>
-<a href="小五/上學期/社會/chapter-03/02-student-notes.html"><span>1</span>填空筆記</a>
-<a href="小五/上學期/社會/chapter-03/03-quick-review.html"><span>2</span>考前速讀</a>
-<a href="小五/上學期/社會/chapter-03/04-practice.html"><span>3</span>模擬試題</a>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-03/02-student-notes.html"><span>1</span>填空筆記</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-03/02-student-notes.pdf" aria-label="第三單元填空筆記，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-03/03-quick-review.html"><span>2</span>考前速讀</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-03/03-quick-review.pdf" aria-label="第三單元考前速讀，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-03/04-practice.html"><span>3</span>模擬試題</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-03/04-practice.pdf" aria-label="第三單元模擬試題，手寫 PDF">手寫 PDF</a>
+</div>
 </nav>
-<footer>用兩指放大閱讀，把答案寫在紙上。讀完後按瀏覽器的「上一頁」回到這裡。</footer>
 <details>
 <summary>家長專區與教材下載</summary>
-<a href="小五/上學期/社會/chapter-03/01-parent-notes.html">家長完整版</a>
-<a href="小五/上學期/社會/chapter-03/05-answer-key.html">答案與解析</a>
-<a href="小五/上學期/社會/chapter-03/06-coverage-check.html">教材核對</a>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-03/01-parent-notes.html">家長完整版</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-03/01-parent-notes.pdf" aria-label="第三單元家長完整版，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-03/05-answer-key.html">答案與解析</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-03/05-answer-key.pdf" aria-label="第三單元答案與解析，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-03/06-coverage-check.html">教材核對</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-03/06-coverage-check.pdf" aria-label="第三單元教材核對，手寫 PDF">手寫 PDF</a>
+</div>
 <a href="小五/上學期/社會/chapter-03/chapter-03.zip" download>下載第三單元（ZIP）</a>
 </details>
 <p>社會　／　第四單元</p>
 <h1>大航海時代的臺灣</h1>
 <nav>
-<a href="小五/上學期/社會/chapter-04/02-student-notes.html"><span>1</span>填空筆記</a>
-<a href="小五/上學期/社會/chapter-04/03-quick-review.html"><span>2</span>考前速讀</a>
-<a href="小五/上學期/社會/chapter-04/04-practice.html"><span>3</span>模擬試題</a>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-04/02-student-notes.html"><span>1</span>填空筆記</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-04/02-student-notes.pdf" aria-label="第四單元填空筆記，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-04/03-quick-review.html"><span>2</span>考前速讀</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-04/03-quick-review.pdf" aria-label="第四單元考前速讀，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-04/04-practice.html"><span>3</span>模擬試題</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-04/04-practice.pdf" aria-label="第四單元模擬試題，手寫 PDF">手寫 PDF</a>
+</div>
 </nav>
-<footer>用兩指放大閱讀，把答案寫在紙上。讀完後按瀏覽器的「上一頁」回到這裡。</footer>
 <details>
 <summary>家長專區與教材下載</summary>
-<a href="小五/上學期/社會/chapter-04/01-parent-notes.html">家長完整版</a>
-<a href="小五/上學期/社會/chapter-04/05-answer-key.html">答案與解析</a>
-<a href="小五/上學期/社會/chapter-04/06-coverage-check.html">教材核對</a>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-04/01-parent-notes.html">家長完整版</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-04/01-parent-notes.pdf" aria-label="第四單元家長完整版，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-04/05-answer-key.html">答案與解析</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-04/05-answer-key.pdf" aria-label="第四單元答案與解析，手寫 PDF">手寫 PDF</a>
+</div>
+<div class="row">
+  <a href="小五/上學期/社會/chapter-04/06-coverage-check.html">教材核對</a>
+  <a class="pdf" href="小五/上學期/社會/chapter-04/06-coverage-check.pdf" aria-label="第四單元教材核對，手寫 PDF">手寫 PDF</a>
+</div>
 <a href="小五/上學期/社會/chapter-04/chapter-04.zip" download>下載第四單元（ZIP）</a>
 </details>
 </main>
